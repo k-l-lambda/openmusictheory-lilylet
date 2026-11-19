@@ -75,6 +75,7 @@ The generated writer follows the local Lilylet tutorial (`static/docs/lilylet-tu
 - Lilylet is relative-pitch notation. Newlines reset the pitch reference to middle C. Verify sounding pitches after serialization with the parser's `pitchToMidi`; do not guess octave marks from semitones alone. Chord-internal references and tie fragments need their own checks.
 - Emit `\clef` only on first use or when it changes. Pure-rest voices do not need `\stemUp`/`\stemDown`. Use `\ottava #1`, `\ottava #-1`, and `\ottava #0` as scoped contexts. Use `\clef "percussion"` for drum display parts when supported by the installed version.
 - A chord means genuinely simultaneous attacks within the configured tolerance. A rapid sequence is not a chord because note releases overlap.
+- Optional harmonic/form annotations may be attached to a representative event with `\chords "Em"` and `^\markup "A — continuation"`. Keep annotations separate from the source-event audit: a Roman-numeral/chord label is an analytical interpretation, not a claim that every sounding pitch belongs to that chord.
 - A cross-bar source note becomes tied segments only when the same source ID continues into the immediately following bar. Never use a tie to connect repeated attacks or to hide a quantization collision.
 
 ## Inspect, transcribe, verify
