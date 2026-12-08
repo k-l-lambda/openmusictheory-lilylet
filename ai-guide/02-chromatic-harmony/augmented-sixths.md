@@ -2,7 +2,7 @@
 title: Augmented-Sixth Chords
 category: chromatic-harmony
 tags: [augmented-sixth, italian, french, german, chromaticism]
-related: [neapolitan, applied-chords, chromatic-sequences]
+related: [neapolitan, applied-chords, chromatic-sequences, common-tone-chords]
 difficulty: advanced
 examples: [02-neapolitan-and-augmented-sixths, 02-beethoven-op119-1-italian-sixth, 02-mozart-k465-iv-french-sixth, 02-beethoven-op109-iii-german-sixth]
 ---
@@ -146,7 +146,7 @@ do → (holds) → ti
 - **Bass approach la–le–sol**: the +6 can be approached by chromatic step in the bass: a chord with la in the bass (e.g. IV6, as in the K. 465 example below) → +6 on le → V on sol.
 - **Lament bass / phrygian HC**: in a lament-bass progression do–te–le–sol, replacing iv6's fa with fi on le turns iv6–V (phrygian HC) into +6–V.
 - +6 chords resolve to V (with or without a seventh). The Ger+6 is normally followed by a cad. 6/4, which avoids the parallel fifths le–me → sol–re.
-- They can also act as embellishing (common-tone) chords; see v2 05/04.
+- They can also act as embellishing chords (CT+6); see [Common-Tone Chords](common-tone-chords.md).
 
 ## Compositional Application
 
@@ -226,3 +226,4 @@ Transcribed in lilylet (see the [primer](../examples/lilylet-primer.md)); each e
 - [Applied Chords](applied-chords.md) - Other chromatic approaches
 - [Cadences](../01-harmonic-functions/cadences.md) - Cadential context
 - [Chromatic Sequences](chromatic-sequences.md)
+- [Common-Tone Chords](common-tone-chords.md) - Ger+6 sonority used as an embellishing chord

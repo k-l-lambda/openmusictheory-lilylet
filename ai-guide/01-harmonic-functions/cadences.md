@@ -1,7 +1,7 @@
 ---
 title: Cadences
 category: harmonic-functions
-tags: [cadence, PAC, IAC, HC, phrase-ending, closure]
+tags: [cadence, PAC, IAC, HC, phrase-ending, closure, simple-cadence, compound-cadence, double-cadence, cadential-64]
 related: [prolongation, phrase-structure, species-counterpoint, rule-of-the-octave]
 difficulty: foundational
 examples: [01-cadential64, 01-cadential64-full, 01-cadential64-7th, 01-compound43, 01-compound43-full, 01-double-cadence, 05-d5dropfifth, 05-d5problem, 05-deceptive, 05-deceptive7, 05-t1dropfifth]
@@ -45,34 +45,28 @@ A cadence is a point of harmonic arrival that punctuates phrase endings. Cadence
 
 ## Cadence Elaborations
 
-### Simple Cadence
+A second classification, from Italian keyboard treatises (Furno, Fenaroli; Gjerdingen). It sorts cadences by **what happens over the cadential dominant**. It sits on top of PAC/IAC/HC and does not replace them: a cadence is, for example, "a compound PAC".
 
-Single dominant chord (triad or seventh) resolving to tonic.
+| Type | Over the dominant | Bass | Figures | Works with |
+|------|-------------------|------|---------|------------|
+| Simple | One chord, triad or seventh | *sol* once | 5/3 or 7 | PAC, IAC, HC (the V7 version mostly in authentic cadences) |
+| Compound, 4–3 | *do*→*ti* suspension; fifth and octave held | *sol* repeated, often down an octave | 4–3 (= 8/5/4–8/5/3) | PAC, IAC, HC |
+| Compound, cadential 6/4 | 4–3 plus *mi/me*→*re* (6–5) | *sol* repeated, doubled | 6/4–5/3 (= 8/6/4–8/5/3) | PAC, IAC, HC |
+| Compound, cadential 6/4 with 7th | as above; the doubling voice moves to the seventh (*fa*) | *sol* repeated | 8/6/4–7/5/3 (four voices) | Mainly authentic cadences; rare in HC |
+| Double | 5/3–6/4–5/4–5/3 | *sol* held | 5/3–6/4–5/4–5/3; a 7th can be added to any 5/3 or 5/4 chord | Almost only PAC; galant, out of use by Haydn and Mozart |
 
-```
-V → I  or  V7 → I
-```
+**Do not mix these up.** A single suspension over the dominant already makes the cadence **compound** (the 4–3 type), even without a 6/4. "Simple" means the dominant is one chord with no suspension.
 
-### Compound Cadence (Cadential 6/4)
-
-Dominant prolonged with suspension figure:
-
-```
-I6/4 → V → I
-```
-
-**Voice-leading requirements:**
-- 6th above bass (do) resolves down to 5th (ti)
-- 4th above bass (mi) resolves down to 3rd (re)
-- Both act as suspensions: must resolve DOWN by step
-
-### Double Cadence
-
-Four-stage dominant elaboration (common in Galant style):
+### Cadential 6/4: Voice Leading
 
 ```
-V5/3 → V6/4 → V5/4 → V5/3 → I
+Bass:   sol ─── sol
+6th:    mi  →   re     (6–5)
+4th:    do  →   ti     (4–3)
 ```
+
+- Both the 6th and the 4th act as **suspensions**, even though the 6/4 is a consonant triad. They must resolve **down by step** in the same voice and be prepared by common tone or step.
+- OMT 2e labels the 6/4 and its resolution as one dominant: V with 6–5 over 4–3, optionally (8–7) (`v2/03-diatonic-harmony/05-cadential-64.md`). Writing it as "I6/4" misreads its function; it is not a tonic chord.
 
 ## Functional Patterns
 
@@ -151,6 +145,9 @@ Do not treat (IV)–I or V–vi as the cadence that closes a theme.
 |------------|------------|----------|
 | `v2/03-diatonic-harmony/10-plagal-motion.md` | https://viva.pressbooks.pub/openmusictheory/chapter/plagal-motion/ | plagal motion |
 | `v2/03-diatonic-harmony/11-la-in-the-bass.md` | https://viva.pressbooks.pub/openmusictheory/chapter/la-in-the-bass/ | deceptive motion, phrygian HC |
+| `v2/03-diatonic-harmony/05-cadential-64.md` | https://viva.pressbooks.pub/openmusictheory/chapter/cadential-64/ | cad. 6/4 labelled as one dominant unit |
+
+V1: `cadenceTypes.md` (PAC/IAC/HC; simple, compound and double cadences, with figures).
 
 ## Score Examples
 
@@ -173,7 +170,7 @@ Transcribed in lilylet (see the [primer](../examples/lilylet-primer.md)); each e
 ## Related Topics
 
 - [Phrase Structure](../04-phrase-structure/_overview.md) - Periods and sentences
-- [Prolongation](prolongation.md) - Extending functions before cadence *(planned)*
+- [Prolongation](prolongation.md) - Extending functions before cadence
 - [Formal Schemas](../05-formal-schemas/_overview.md) - Cadential patterns in schemas
 - [Species Counterpoint](../10-counterpoint/species-counterpoint.md)
 - [Rule of the Octave and Cadential Schemas](../05-formal-schemas/rule-of-the-octave.md)

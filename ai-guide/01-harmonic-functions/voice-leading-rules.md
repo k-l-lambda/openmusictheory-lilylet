@@ -21,10 +21,20 @@ A **tendency tone** is a scale degree that naturally progresses to specific pitc
 
 ### Primary Tendency Tones
 
+OMT names exactly two: *ti* (not *te*) and *le* (not *la*).
+
 | Scale Degree | Tendency | Resolution | Context |
 |--------------|----------|------------|---------|
-| ti (leading tone) | Strong upward | → do | Strongest in D function |
-| le (lowered 6) | Often downward | → sol | Context-dependent |
+| ti (leading tone) | Strong upward | → do, same voice | Strongest in a D chord; resolves when the function changes (to T or S). Has exceptions (below) |
+| le (lowered 6) | Downward | → sol, same voice | "Less dependent on function" and "relatively context-independent" (OMT). No exceptions listed |
+
+The two differ in kind. *ti*'s pull comes from dominant function; *le*'s pull is melodic and holds in any chord. This is why vii°⁴₂, the one inversion of vii°7 with *le* in the bass, is rare: *le* must go down to *sol* in the bass, so vii°⁴₂ goes to V or cad.⁶₄ (`v2/03-diatonic-harmony/08-leading-tone-chord.md`).
+
+### Spelling Shows Direction
+
+Chromatic syllables follow direction (`chromaticSolfege.md`): an ascending chromatic scale uses raised syllables (*di ri fi si li*), a descending one uses lowered syllables (*ra me se le te*). Raised tones act as temporary leading tones and resolve **up**, as in [Applied Chords](../02-chromatic-harmony/applied-chords.md). Lowered tones resolve **down**.
+
+So one key can carry opposite tendencies depending on how it is spelled. In C major, G♯ is *si* and goes up to *la* (A), while A♭ is *le* and goes down to *sol* (G). When a score respells the same pitch (G♯ → A♭, or the reverse), it is telling you the resolution has changed direction. This last point combines the two OMT statements above; OMT does not state it in one place.
 
 ### Ti Resolution Rules
 
@@ -134,6 +144,14 @@ ii7 - V: do (1st of S with 2) → ti (resolves down)
 2. **Always** resolve functional dissonances down by step
 3. **Always** prepare dissonances by common tone or step
 4. **Exceptions** for established schemata patterns only
+
+## Sources
+
+| Source | Used for |
+|--------|----------|
+| `tendencyTonesFunctionalDissonances.md` (V1) | ti and le, ti's exceptions, functional dissonances, preparation and transfer |
+| `chromaticSolfege.md` (V1) | raised syllables ascending, lowered syllables descending |
+| `v2/03-diatonic-harmony/08-leading-tone-chord.md` — https://viva.pressbooks.pub/openmusictheory/chapter/leading-tone-chord/ | *le* in vii°7; why vii°⁴₂ is rare |
 
 ## Score Examples
 

@@ -15,7 +15,7 @@ tags: [index, navigation, toc]
 | Topic | Section | Key Concepts |
 |-------|---------|--------------|
 | Functions | 01 | T-S-D, triggers, voice-leading, prolongation, analysis |
-| Chromaticism | 02 | Applied chords, mixture, Aug6, Neapolitan, modulation, chromatic sequences, neo-Riemannian |
+| Chromaticism | 02 | Applied chords, mixture, Aug6, Neapolitan, common-tone chords, modulation, chromatic sequences, neo-Riemannian |
 | Progressions | 03 | Classical, pop-rock, pop schemas, blues, Everett systems |
 | Phrases | 04 | Sentence, period, hybrid, compound, theme functions |
 | Schemas | 05 | Meyer, Prinner, Fonte, rule of the octave, pre-/post-cadential |
@@ -68,6 +68,7 @@ tags: [index, navigation, toc]
 - [Pitch-Class Sets](08-post-tonal/pitch-class-sets.md)
 - [Twelve-Tone Technique](08-post-tonal/twelve-tone.md)
 - [Chromatic Sequences](02-chromatic-harmony/chromatic-sequences.md)
+- [Common-Tone Chords](02-chromatic-harmony/common-tone-chords.md)
 - [Neo-Riemannian and Mediants](02-chromatic-harmony/neo-riemannian-and-mediants.md)
 - [Rule of the Octave](05-formal-schemas/rule-of-the-octave.md)
 
@@ -91,6 +92,7 @@ Extensions beyond diatonic harmony.
 - [Neapolitan Chord](02-chromatic-harmony/neapolitan.md)
 - [Modulation](02-chromatic-harmony/modulation.md)
 - [Chromatic Sequences](02-chromatic-harmony/chromatic-sequences.md) - Chromatic sequences, omnibus, equal divisions
+- [Common-Tone Chords](02-chromatic-harmony/common-tone-chords.md) - CT°7 and CT+6 as embellishing chords
 - [Neo-Riemannian and Mediants](02-chromatic-harmony/neo-riemannian-and-mediants.md) - PLR, cycles, chromatic mediants
 
 ### 03 - Progressions

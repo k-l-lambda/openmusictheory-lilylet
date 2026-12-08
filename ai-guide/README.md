@@ -23,7 +23,7 @@ This guide assumes familiarity with:
 | Section | Content |
 |---------|---------|
 | **01-harmonic-functions/** | Core T-S-D framework, prolongation, cadences |
-| **02-chromatic-harmony/** | Applied chords, modal mixture, Aug6, modulation, chromatic sequences, neo-Riemannian/mediants |
+| **02-chromatic-harmony/** | Applied chords, modal mixture, Aug6, common-tone chords, modulation, chromatic sequences, neo-Riemannian/mediants |
 | **03-progressions/** | Stock progressions (classical, pop/rock, OMT 2e pop schemas, blues) |
 | **04-phrase-structure/** | Sentence, period, hybrid themes |
 | **05-formal-schemas/** | Galant schemata (Meyer, Prinner, Fonte, etc.), rule of the octave |

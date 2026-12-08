@@ -2,7 +2,7 @@
 title: Applied Chords (Secondary Dominants)
 category: chromatic-harmony
 tags: [secondary-dominant, tonicization, chromaticism, V-of]
-related: [modal-mixture, modulation, jazz-harmony, chromatic-sequences, neo-riemannian-and-mediants]
+related: [modal-mixture, modulation, jazz-harmony, chromatic-sequences, neo-riemannian-and-mediants, common-tone-chords]
 difficulty: intermediate
 examples: [02-d7-of-v, 02-applied-chord-bass-line]
 ---
@@ -190,9 +190,10 @@ Transcribed in lilylet (see the [primer](../examples/lilylet-primer.md)); each e
 
 ## Related Topics
 
-- [Modal Mixture](modal-mixture.md) - Borrowing from parallel mode *(planned)*
-- [Modulation](modulation.md) - When tonicization becomes key change *(planned)*
-- [Voice-Leading Rules](../01-harmonic-functions/voice-leading-rules.md) - Tendency tones *(planned)*
+- [Modal Mixture](modal-mixture.md) - Borrowing from parallel mode
+- [Modulation](modulation.md) - When tonicization becomes key change
+- [Voice-Leading Rules](../01-harmonic-functions/voice-leading-rules.md) - Tendency tones; raised vs. lowered spelling
+- [Common-Tone Chords](common-tone-chords.md) - When a °7 shares a tone with its resolution, it is CT°7, not vii°7/x
 - [Jazz Harmony](../09-jazz/jazz-harmony.md)
 - [Chromatic Sequences](chromatic-sequences.md)
 - [Neo-Riemannian Transformations and Mediants](neo-riemannian-and-mediants.md)
