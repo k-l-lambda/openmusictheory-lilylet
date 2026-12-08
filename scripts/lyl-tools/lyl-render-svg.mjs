@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import createVerovioModule from 'verovio/wasm';
+import {VerovioToolkit} from 'verovio/esm';
+const mod = await createVerovioModule();
+const tk = new VerovioToolkit(mod);
+tk.setOptions({pageWidth: 2100, pageHeight: 60000, adjustPageHeight: true});
+tk.loadData(fs.readFileSync(process.argv[2], 'utf8'));
+const svg = tk.renderToSVG(1);
+fs.writeFileSync(process.argv[3], svg);
+const g = t => (svg.match(new RegExp('class="' + t + '"', 'g')) || []).length;
+console.log(process.argv[3], 'len', svg.length, '| mRest', g('mRest'), '| rest', g('rest'), '| note', g('note'), '| chord', g('chord'));
