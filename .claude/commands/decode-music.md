@@ -36,11 +36,13 @@ Freeze the validated score before writing the report. Return it as a single `lyl
 
 ## Decoding report (required after reconstruction)
 
-As the same blind decoder, write a standalone Markdown report in the user's language. Keep the same source restrictions: do not seek the original score, encoder, or scoring feedback, and do not revise the frozen answer. Document the interpretation in enough detail for another reader to reproduce it:
+As the same blind decoder, write a standalone Markdown report in the user's language. Keep the same source restrictions: do not seek the original score, encoder, or scoring feedback, and do not revise the frozen answer.
 
-- Give a glossary of the sketch's symbols, abbreviations, numbers, and meaningful spatial conventions. Explain reading order, units, scope, defaults, overrides, and resets. Identify any unresolved symbols.
-- Explain how the notation determines pitches, octaves, onsets, durations, voices, chords, repeats, transpositions, and performance markings, as applicable. For algorithmic encodings, specify the state, update rules, and stopping conditions; include reproducible pseudocode or a standalone unpacker.
-- Work through concrete examples from the sketch, citing the corresponding measures in the answer. Distinguish encoded facts from inferred choices, explain how ambiguities were resolved, and note what cannot be recovered uniquely.
-- List the sources and tools actually used, how OMT informed the reconstruction, and the checks performed, including results, warnings, and skipped checks. Do not claim agreement with an unseen original.
+Write a **natural-language reading of the sketch** for a musician who does not program. Explain what the sketch says, not how you programmed a decoder. Do not include code, pseudocode, an unpacker, or an implementation walkthrough.
+
+- Start with the musical picture conveyed by the sketch. Explain how to read it in order, including its symbols, abbreviations, numbers, spacing, units, scope, defaults, overrides, and resets. Identify any unresolved symbols.
+- Explain how the notation conveys pitches, octaves, onsets, durations, voices, chords, repeats, transpositions, and performance markings, as applicable. If the data is packed, describe in plain words what the packing conventions mean and which musical choices the data specifies.
+- Walk through concrete examples from the sketch, citing the corresponding measures in the answer. Distinguish encoded facts from inferred choices, explain how ambiguities were resolved, and note what cannot be recovered uniquely.
+- Close with a brief note on the sources and tools actually used, how OMT informed the reading, and the checks performed, including results, warnings, and skipped checks. Do not claim agreement with an unseen original.
 
 Create `decoder-notes.md` beside the sketch using exclusive creation (never read or overwrite an existing report). On success, return only the frozen score block. If the file already exists or writing is unavailable, return the report inline after the score block instead.
