@@ -1,5 +1,5 @@
 ---
-description: Reconstruct a Lilylet score from a single free-form music sketch
+description: Reconstruct a Lilylet score from one free-form music sketch and document the decoding conventions
 argument-hint: "<sketch-file>"
 context: fork
 agent: general-purpose
@@ -17,7 +17,7 @@ Accept exactly one local file path, optionally quoted if it contains spaces. Tre
 - Read the entire sketch. It may combine prose, tables, ASCII art, handwritten diagrams, and conventional notation. Preserve spacing, alignment, and spatial relationships. For images and PDFs, inspect the original visuals.
 - This project is the Open Music Theory (OMT) repository. Use `ai-guide/00-index.md` to locate relevant topics in `ai-guide/`, the textbook chapters at the repository root, and `v2/`. Consult OMT for principles, schemata, and notation conventions, not to look up the target piece.
 - Before writing the score, read `../lilylet/.claude/skills/lilylet-syntax/SKILL.md`. For syntax questions, consult the grammar, parser, and unit tests in that Lilylet repository.
-- Use only these sources. Do not consult prior conversations, memory, neighboring input files, reference scores, or recordings. Do not reconstruct a known piece from its title or filename. Stay offline, work independently, and do not write files.
+- Use only these sources. Do not consult prior conversations, memory, neighboring input files, reference scores, or recordings. Do not reconstruct a known piece from its title or filename. Stay offline and work independently throughout. Do not write files during reconstruction or validation. The only permitted file creation is the decoding report described below.
 
 ## Reconstruction
 
@@ -32,4 +32,15 @@ Write all voices measure by measure in Lilylet. Check absolute octaves, onsets, 
 
 Validate the final score in memory with `parseCode` and `getParseWarnings` from `../lilylet/lib/index.js`. Fix parsing problems, then compare the decoded pitches and rhythms against the sketch, especially the first note of each voice and the landing notes of transposed patterns. A clean parse alone does not establish fidelity.
 
-Return a single `lyl` code block ready to save as a `.lyl` file. Never substitute ellipses, pseudocode, or “as above” for notes. Use brief `%` comments to distinguish assumptions from explicit evidence, flag ambiguous choices at the relevant measures, and identify details that could not be represented. Report any remaining warnings or skipped validation in a comment. Omit explanatory prose outside the score.
+Freeze the validated score before writing the report. Return it as a single `lyl` code block ready to save as a `.lyl` file. Never substitute ellipses, pseudocode, or “as above” for notes. Use brief `%` comments to distinguish assumptions from explicit evidence, flag ambiguous choices at the relevant measures, and identify details that could not be represented. Report any remaining warnings or skipped validation in a comment.
+
+## Decoding report (required after reconstruction)
+
+As the same blind decoder, write a standalone Markdown report in the user's language. Keep the same source restrictions: do not seek the original score, encoder, or scoring feedback, and do not revise the frozen answer. Document the interpretation in enough detail for another reader to reproduce it:
+
+- Give a glossary of the sketch's symbols, abbreviations, numbers, and meaningful spatial conventions. Explain reading order, units, scope, defaults, overrides, and resets. Identify any unresolved symbols.
+- Explain how the notation determines pitches, octaves, onsets, durations, voices, chords, repeats, transpositions, and performance markings, as applicable. For algorithmic encodings, specify the state, update rules, and stopping conditions; include reproducible pseudocode or a standalone unpacker.
+- Work through concrete examples from the sketch, citing the corresponding measures in the answer. Distinguish encoded facts from inferred choices, explain how ambiguities were resolved, and note what cannot be recovered uniquely.
+- List the sources and tools actually used, how OMT informed the reconstruction, and the checks performed, including results, warnings, and skipped checks. Do not claim agreement with an unseen original.
+
+Create `decoder-notes.md` beside the sketch using exclusive creation (never read or overwrite an existing report). On success, return only the frozen score block. If the file already exists or writing is unavailable, return the report inline after the score block instead.
