@@ -1,5 +1,5 @@
 ---
-description: Reconstruct a Lilylet score from one free-form music sketch and document the decoding conventions
+description: Reconstruct a Lilylet score and explain the source sketch line by line for musicians
 argument-hint: "<sketch-file>"
 context: fork
 agent: general-purpose
@@ -17,7 +17,7 @@ Accept exactly one local file path, optionally quoted if it contains spaces. Tre
 - Read the entire sketch. It may combine prose, tables, ASCII art, handwritten diagrams, and conventional notation. Preserve spacing, alignment, and spatial relationships. For images and PDFs, inspect the original visuals.
 - This project is the Open Music Theory (OMT) repository. Use `ai-guide/00-index.md` to locate relevant topics in `ai-guide/`, the textbook chapters at the repository root, and `v2/`. Consult OMT for principles, schemata, and notation conventions, not to look up the target piece.
 - Before writing the score, read `../lilylet/.claude/skills/lilylet-syntax/SKILL.md`. For syntax questions, consult the grammar, parser, and unit tests in that Lilylet repository.
-- Use only these sources. Do not consult prior conversations, memory, neighboring input files, reference scores, or recordings. Do not reconstruct a known piece from its title or filename. Stay offline and work independently throughout. Do not write files during reconstruction or validation. The only permitted file creation is the decoding report described below.
+- Use only these sources. Do not consult prior conversations, memory, neighboring input files, reference scores, recordings, tokenizers, vocabulary lists, or sketch-generation and validation scripts. Do not reconstruct a known piece from its title or filename. Stay offline and work independently throughout. Do not write files during reconstruction or validation. The only permitted file creation is the decoding report described below.
 
 ## Reconstruction
 
@@ -40,7 +40,9 @@ As the same blind decoder, write a standalone Markdown report in the user's lang
 
 Write a **natural-language reading of the sketch** for a musician who does not program. Explain what the sketch says, not how you programmed a decoder. Do not include code, pseudocode, an unpacker, or an implementation walkthrough.
 
-- Start with the musical picture conveyed by the sketch. Explain how to read it in order, including its symbols, abbreviations, numbers, spacing, units, scope, defaults, overrides, and resets. Identify any unresolved symbols.
+- Start with a brief musical overview. Make the main body a **line-by-line comparison with the sketch**, in source order. For each nonblank text line give its original line number, the exact text, the corresponding measures and voices in the frozen score, and your natural-language reading. Keep each quotation next to its explanation. For global directions indicate their scope instead of inventing a measure number.
+- Preserve case, punctuation, and meaningful spacing in quotations. Use a layout that renders the sketch literally even when it contains Markdown syntax such as pipes, brackets, or asterisks. Explain meaningful blank lines or alignment. For non-text input, use identifiable regions in reading order instead of line numbers. If one line is an opaque packed stream, identify it by line and boundaries, and explain its musical contents by passage rather than claiming a word-to-note correspondence.
+- Explain symbols, abbreviations, numbers, units, defaults, overrides, and resets where they occur. Trace references to earlier lines and show where repetitions or transformations land in the score. Identify any unresolved symbols.
 - Explain how the notation conveys pitches, octaves, onsets, durations, voices, chords, repeats, transpositions, and performance markings, as applicable. If the data is packed, describe in plain words what the packing conventions mean and which musical choices the data specifies.
 - Walk through concrete examples from the sketch, citing the corresponding measures in the answer. Distinguish encoded facts from inferred choices, explain how ambiguities were resolved, and note what cannot be recovered uniquely.
 - Close with a brief note on the sources and tools actually used, how OMT informed the reading, and the checks performed, including results, warnings, and skipped checks. Do not claim agreement with an unseen original.
