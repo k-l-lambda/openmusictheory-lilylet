@@ -36,22 +36,25 @@ Read the full score and `../lilylet/.claude/skills/lilylet-syntax/SKILL.md` for 
 
 ## Optional suggestions: finding and describing patterns
 
-These are starting points, **not a checklist, template or prescribed notation**. Let the score suggest its own organizing principles. Try alternatives, combine ideas or discard every suggestion below if another approach gives a blind reader more music per token.
+**The writing method is open.** These are prompts for exploration, not a checklist, template or notation shared with the reader. Look for regularities specific to the score, including ones not listed here. Combine, adapt or discard these ideas to convey more music per token.
 
-### Finding patterns
+### Discover what stays the same
 
-- **Start with a reduction.** Map phrases, key and meter changes and cadences. Compare the bass and highest sounding note on strong beats. Look for bass cycles, pedal points and sequences. Ignore octaves temporarily to spot a pattern, then restore the actual register. A bass note need not be the chord root.
-- **Search at several lengths.** Compare phrase returns, then shorter cells such as the first four attacks or the last two beats. Try the same beat in distant bars, pickups across barlines and entries displaced by a beat. A shared opening with a different cadence may be cheaper to describe as a partial repeat.
-- **Follow a line across voices.** Look for a melody moving to another hand, becoming an inner voice or surviving as one edge of a chord. Compare each voice separately, then the combined pitches at each onset: a change of hands can disguise the same notes.
-- **Compare rhythm and pitch separately.** Matching onsets with different release times can reveal a rest filled by a held note. Matching successive intervals can reveal exact transposition; matching scale steps but changing semitone distances suggest a diatonic sequence. Check ties, repeated attacks, passing tones, neighbors and suspensions against their resolutions.
-- **Look inside chords.** Compare intervals above the lowest note or below the melody. Test whether an octave doubling, parallel sixths or a fixed arpeggio order explains several bars. Mark exceptions rather than forcing a uniform voicing or a generic progression.
-- **Test the savings.** Draft a musical explanation, then compare the full text with and without a shortcut, counting its legend, references and exceptions. Try different wording or languages. A little extra clarity in a frequently reused model can prevent mistakes in every return.
+- **Vary the unit of comparison.** Trace phrase boundaries, cadences and returns, then compare shorter spans down to a beat or subdivision. Look across barlines and distant sections. Find exactly where two statements diverge and where they rejoin.
+- **Follow voices independently.** Compare bass, melody and inner lines separately, then compare all pitches sounding together. Material may change hands, move inside a chord or split into alternating strands. Different layers of a return may come from different places.
+- **Separate pitch order from timing.** Compare successive intervals, scale steps, onsets and releases independently. Try reversal, displacement, rhythmic expansion or contraction, and changes of register. A match in one dimension need not extend to the others. Restore absolute octaves and check accidentals before describing a transformation.
+- **Look across repetitions of a figure.** Compare corresponding positions in successive groups. Separate fixed tones from moving lines, the underlying voicing from its order of attack, and a recurring rhythmic pattern from the pitches that fill it. Check whether only a few positions change.
+- **Use theory to generate hypotheses.** Test OMT patterns against the actual bass, common tones, voice leading and resolutions. A harmonic label may explain a passage without determining its register, doubling, spacing or rhythm. Describe what the label leaves open when it matters.
 
-### Lessons from blind trials 7–12
+### Make the intended reading easy to recover
 
-- **7 — Reuse the cell, not the entire bar.** When several bass figures share only their first four attacks, state what follows: hold the fourth, rest, or continue differently. Check the actual sixth and seventh degrees before naming a minor scale. A local chromatic neighbor does not by itself change the key.
-- **8 — Give each layer its own instruction.** For example, “bass as bar 3; melody as bar 7 up a whole tone; add a sixth below.” Say whether to keep the original line. An independently moving inner part needs its own rhythm, not just a chord name.
-- **9 — Budget for coverage.** Before polishing a detailed theme, look for long stretches reduced to bass alone. A short upper line there may recover more than extra detail in a nearly complete bar. Replace “return to original” with a named source range, destination and pitch level, especially when several versions exist.
-- **10 — Put simultaneous notes at their actual positions.** In a recurring arpeggio, define the local reference (bass or root), pulse and bracket meaning. A bracketed pair of degrees at the third attack is clearer than “add octave third,” which can mean the third bar, beat, or note. Attach a repeat count directly to the group it repeats.
-- **11 — Protect boundaries.** Use different separators for bars and concurrent voices. Distinguish “bar 4” from “octave 4,” a short measure from a pedal change, and two final bars from two attacks. Recount each layer against the same bar numbers; inspect where explicit material interrupts a repeat.
-- **12 — Make local timing explicit.** Put a duration change before the group it governs, including an initial rest. Give the first pitch, final pitch or beat, and where normal timing resumes. For a dense chord passage, name the hand, whether it is blocked or broken, and whether the written note is the top or bottom of each voicing. If a reader could reasonably play two different versions, simplify the instruction before shortening it further.
+- **Anchor each reference.** Identify the source voice and span, destination, starting register, repeat count and stopping point. Clarify whether a change adds a voice or replaces material, whether it applies once or on every repetition, and when the original pattern resumes.
+- **Name the reference pitch and direction.** Distinguish scale steps from fixed semitone distances, bass from root, and upper from lower chord tones. For ornaments and doublings, specify which note sets the interval and whether it sounds before, with or after that note.
+- **Give rhythm a scope.** Make the beat unit, subdivision, tuplet span and reset point clear. Distinguish a rest that delays a figure from one that replaces an attack, a held tone from repeated strikes, and grace notes from measured notes. Check that simultaneous layers reach the same boundaries.
+- **Protect high-impact details.** A small ambiguity in a widely reused phrase can propagate through every return. Look for competing readings of numbers, separators, octave changes, tie endings and local overrides. Prefer a few explicit notes when the rule is harder to read than the music.
+
+### Spend the budget where it helps
+
+- **Check coverage by voice as well as by bar.** A regular accompaniment can account for many correct notes while the melody disappears. Consider preserving a recognizable line through an uncovered passage before refining a passage already described well.
+- **Measure net savings.** Compare complete drafts, including definitions, exceptions and references. Try different phrasing, grouping, spacing or bar separators without changing the musical instructions. A shorter byte string need not use fewer tokens.
+- **Reinvest savings deliberately.** Weigh new material against clarifying a recurring figure or a repeated performance gesture. Check both the usual pattern and its exceptions. If a shortcut saves little but makes two different performances equally plausible, keep the clearer wording.
